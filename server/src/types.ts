@@ -301,6 +301,24 @@ export interface WorkspaceSnapshot {
   views: CanvasViewRecord[];
   annotations: UserAnnotationRecord[];
   promotions: EigeniusPromotionRecord[];
+  imports: EigeniusImportRecord[];
+}
+
+/**
+ * A read-only snapshot of kernel resources imported from an Eigenius branch
+ * (see server/src/eigenius/import.ts). `evidenceId` is the ledger evidence
+ * record holding the same graph, so claims can anchor to kernel facts.
+ */
+export interface EigeniusImportRecord {
+  id: string;
+  workspaceId: string;
+  branch: string;
+  headLayer: string;
+  roots: string[];
+  evidenceId: number;
+  contentHash: string;
+  graph: import("./eigenius/import.js").EigeniusImportGraph;
+  createdAt: string;
 }
 
 export type ProviderName =

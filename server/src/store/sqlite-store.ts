@@ -37,6 +37,7 @@ import type {
   ClaimMeta,
   EigeniusProofSpec,
   EigeniusPromotionRecord,
+  EigeniusImportRecord,
   EvidenceMeta,
   HydratedClaim,
   HydratedEvidence,
@@ -251,6 +252,19 @@ export class SqliteLedgerStore {
         verdict TEXT,
         notes TEXT,
         proof_json TEXT,
+        created_at TEXT NOT NULL,
+        FOREIGN KEY (workspace_id) REFERENCES workspaces(id) ON DELETE CASCADE
+      );
+
+      CREATE TABLE IF NOT EXISTS eigenius_imports (
+        id TEXT PRIMARY KEY,
+        workspace_id TEXT NOT NULL,
+        branch TEXT NOT NULL,
+        head_layer TEXT NOT NULL,
+        roots_json TEXT NOT NULL,
+        evidence_id INTEGER NOT NULL,
+        content_hash TEXT NOT NULL,
+        graph_json TEXT NOT NULL,
         created_at TEXT NOT NULL,
         FOREIGN KEY (workspace_id) REFERENCES workspaces(id) ON DELETE CASCADE
       );
@@ -1086,6 +1100,65 @@ export class SqliteLedgerStore {
   }
 
   // -------------------------------------------------------------------------
+  // Eigenius → CharmDec kernel imports (read-only views of kernel branches)
+  // -------------------------------------------------------------------------
+
+  recordEigeniusImport(
+    workspaceId: string,
+    opts: { evidenceId: number; graph: EigeniusImportRecord["graph"] }
+  ): EigeniusImportRecord {
+    const id = crypto.randomUUID();
+    const now = new Date().toISOString();
+    const { graph } = opts;
+    this.db
+      .prepare(
+        `INSERT INTO eigenius_imports
+         (id, workspace_id, branch, head_layer, roots_json, evidence_id, content_hash, graph_json, created_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`
+      )
+      .run(
+        id,
+        workspaceId,
+        graph.branch,
+        graph.headLayer || "",
+        JSON.stringify(graph.roots),
+        opts.evidenceId,
+        graph.contentHash,
+        JSON.stringify(graph),
+        now
+      );
+    this.touchWorkspace(workspaceId);
+    return {
+      id,
+      workspaceId,
+      branch: graph.branch,
+      headLayer: graph.headLayer || "",
+      roots: graph.roots,
+      evidenceId: opts.evidenceId,
+      contentHash: graph.contentHash,
+      graph,
+      createdAt: now,
+    };
+  }
+
+  getEigeniusImports(workspaceId: string): EigeniusImportRecord[] {
+    const rows = this.db
+      .prepare(`SELECT * FROM eigenius_imports WHERE workspace_id = ? ORDER BY created_at DESC, rowid DESC`)
+      .all(workspaceId) as Array<Record<string, unknown>>;
+    return rows.map(r => ({
+      id: String(r.id),
+      workspaceId: String(r.workspace_id),
+      branch: String(r.branch),
+      headLayer: String(r.head_layer),
+      roots: JSON.parse(String(r.roots_json)) as string[],
+      evidenceId: Number(r.evidence_id),
+      contentHash: String(r.content_hash),
+      graph: JSON.parse(String(r.graph_json)) as EigeniusImportRecord["graph"],
+      createdAt: String(r.created_at),
+    }));
+  }
+
+  // -------------------------------------------------------------------------
   // Hydrated Workspace Snapshot (for UI + API)
   // -------------------------------------------------------------------------
 
@@ -1161,6 +1234,7 @@ export class SqliteLedgerStore {
       views: this.getViews(workspaceId),
       annotations: this.getAnnotations(workspaceId),
       promotions: this.getPromotions(workspaceId),
+      imports: this.getEigeniusImports(workspaceId),
     };
   }
 

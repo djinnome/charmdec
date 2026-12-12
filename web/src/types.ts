@@ -299,6 +299,56 @@ export interface WorkspaceSnapshot {
   views: CanvasViewRecord[];
   annotations: UserAnnotationRecord[];
   promotions: EigeniusPromotionRecord[];
+  /** Read-only kernel snapshots imported from Eigenius (absent on older servers). */
+  imports?: EigeniusImportRecord[];
+}
+
+export type EigeniusNodeRole =
+  | "verdict"
+  | "reasoning"
+  | "justification"
+  | "computation"
+  | "dataset"
+  | "literature"
+  | "conclusion"
+  | "resource";
+
+export interface EigeniusImportNode {
+  iri: string;
+  found: boolean;
+  shortName?: string;
+  description?: string;
+  types: string[];
+  role: EigeniusNodeRole;
+  verdict?: string;
+  kernelVerdict?: string;
+  verdictSource?: "institution-verdict" | "grounds-judgement" | "proof-judgement";
+  verdictIri?: string;
+  attributes: Record<string, unknown>;
+  depth: number;
+}
+
+export interface EigeniusImportRecord {
+  id: string;
+  workspaceId: string;
+  branch: string;
+  headLayer: string;
+  roots: string[];
+  evidenceId: number;
+  contentHash: string;
+  graph: {
+    branch: string;
+    headLayer?: string;
+    roots: string[];
+    followPrefixes: string[];
+    nodes: EigeniusImportNode[];
+    edges: Array<{ source: string; target: string; predicate: string }>;
+    truncated: boolean;
+    missing: string[];
+    counts: Record<EigeniusNodeRole, number> & { total: number; holds: number; grounded?: number };
+    contentHash: string;
+  };
+  createdAt: string;
 }
 
 export type ProviderName =

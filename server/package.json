@@ -8,7 +8,11 @@
     "start": "tsx src/index.ts",
     "mcp": "tsx src/mcp-stdio.ts",
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "test": "tsx --test src/**/*.test.ts"
+    "test": "tsx --test src/**/*.test.ts",
+    "ivv:wrn": "tsx scripts/ivv/wrn-structured.ts",
+    "ivv:dismech": "tsx scripts/ivv/dismech-ingest.ts",
+    "ivv:y0": "tsx scripts/ivv/y0-identify.ts",
+    "ivv:wrn-ref": "tsx scripts/ivv/wrn-reference-check.ts"
   },
   "dependencies": {
     "@anthropic-ai/bedrock-sdk": "^0.26.4",

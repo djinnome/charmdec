@@ -22,6 +22,7 @@ import {
   summarizeLedger,
 } from "../../../core/src/ops.js";
 import { buildEigeniusPromotionBundle } from "../eigenius/export.js";
+import { importEigeniusIntoWorkspace } from "../eigenius/import.js";
 import type {
   AnchorSpec,
   CanvasViewKind,
@@ -415,6 +416,35 @@ export const CHARMDEC_MCP_TOOL_LIST = [
             "Target Eigenius bootstrap ontology ('reflection' for ObservedResource/DeclaredResource, 'prov' for prov:Agent/Activity/Source). Default: 'reflection'.",
         },
       },
+    },
+  },
+  {
+    name: "charmdec_import_eigenius",
+    description:
+      "Import (read-only) what an Eigenius kernel branch already holds into a workspace: walks IRI-valued predicates from `roots` via eigenius_inspect, pinned to the branch head layer, and records the deterministic graph (conclusions, reasoning sentences, verdicts, computations, literature) as one evidence record E# plus a kernel view in the Eigenius tab, cross-linked to claims whose sourceIds cite the same IRIs. Claims can anchor to kernel facts with jsonpath anchors into that E#.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        workspaceId: { type: "string" },
+        branch: { type: "string", description: "Eigenius branch to read (e.g. 'wrn-helicase')" },
+        roots: {
+          type: "array",
+          items: { type: "string" },
+          description: "Root resource IRIs to start from (e.g. ['urn:eigenius:pub:wrn:concl_main'])",
+        },
+        followPrefixes: {
+          type: "array",
+          items: { type: "string" },
+          description: "Only follow IRIs with these prefixes (default: the roots' namespaces)",
+        },
+        maxNodes: { type: "number", description: "Max resources to inspect (default 150, max 1000)" },
+        maxDepth: { type: "number", description: "Max BFS depth (default 8)" },
+        query: {
+          type: "string",
+          description: "Optional EigenQL query; every urn:eigenius IRI in its result is added as a root (e.g. to pick up verdict resources that point at conclusions)",
+        },
+      },
+      required: ["workspaceId", "branch"],
     },
   },
   {
@@ -996,6 +1026,43 @@ export function createCharmDecMcpServer(deps: CharmDecMcpDeps): Server {
                 : undefined,
           });
           return ok(bundle);
+        }
+
+        case "charmdec_import_eigenius": {
+          const wsId = resolveWorkspaceId();
+          if (!wsId) return fail("Workspace ID is required.");
+          const roots = Array.isArray(args.roots) ? (args.roots as unknown[]).map(String) : [];
+          const { record, label } = await importEigeniusIntoWorkspace({ store, mcp, bus }, wsId, {
+            branch: String(args.branch || ""),
+            roots,
+            followPrefixes: Array.isArray(args.followPrefixes)
+              ? (args.followPrefixes as unknown[]).map(String)
+              : undefined,
+            maxNodes: typeof args.maxNodes === "number" ? args.maxNodes : undefined,
+            maxDepth: typeof args.maxDepth === "number" ? args.maxDepth : undefined,
+            query: typeof args.query === "string" ? args.query : undefined,
+          });
+          const g = record.graph;
+          return ok({
+            importId: record.id,
+            evidence: label,
+            branch: g.branch,
+            headLayer: g.headLayer,
+            contentHash: g.contentHash,
+            counts: g.counts,
+            truncated: g.truncated,
+            missing: g.missing,
+            nodes: g.nodes.map((n, i) => ({
+              index: i,
+              iri: n.iri,
+              shortName: n.shortName,
+              role: n.role,
+              verdict: n.verdict,
+              kernelVerdict: n.kernelVerdict,
+              verdictSource: n.verdictSource,
+              found: n.found,
+            })),
+          });
         }
 
         case "charmdec_record_promotion": {

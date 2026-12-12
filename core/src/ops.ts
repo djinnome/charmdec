@@ -147,6 +147,31 @@ export function previewRetractClaimImpact(
   return impacted;
 }
 
+/**
+ * Joint what-if: retract several claims together (e.g. every claim citing one
+ * paper) and report which other active claims change status. With DNF premise
+ * groups a joint retraction can fail claims that no single retraction does.
+ * Composes the verified `retractClaim`; never mutates the input ledger.
+ */
+export function previewRetractClaimsImpact(
+  ledger: Ledger,
+  claimIds: number[]
+): number[] {
+  const targets = new Set(claimIds.filter(id => id >= 0 && id < ledger.claims.length));
+  let after = ledger;
+  for (const id of targets) after = retractClaim(after, id);
+  const impacted: number[] = [];
+  for (let i = 0; i < ledger.claims.length; i++) {
+    if (targets.has(i)) continue;
+    const beforeSt = ledger.claims[i].status;
+    const afterSt = after.claims[i].status;
+    if ((beforeSt === "certified" || beforeSt === "inferred") && afterSt !== beforeSt) {
+      impacted.push(i);
+    }
+  }
+  return impacted;
+}
+
 export {
   emptyLedger,
   summarizeLedger,

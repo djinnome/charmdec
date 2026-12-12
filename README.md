@@ -88,6 +88,7 @@ npm run mcp
 | `charmdec_resolve_annotation` | Mark a human reviewer note/dispute as addressed with an explanation |
 | `charmdec_prepare_promotion` | Export verified claims, evidence, and citations as Eigenius-ready Eigon-JSON (`reflection` or `prov`) + formalization manifest |
 | `charmdec_record_promotion` | Record Eigenius commit provenance (`branch`, `layerId`, `resourceIri`, `verdict`) back onto CharmDec so layers & verdicts appear live in the UI |
+| `charmdec_import_eigenius` | Read-only import of what an Eigenius branch already holds. Walks from root IRIs, pinned to the branch head layer, and pulls in conclusions, reasoning sentences, computations and kernel verdicts. The result is recorded as one evidence record, shown in the Eigenius tab next to the CharmDec claims that cite the same IRIs |
 
 ## Using CharmDec with Eigenius
 
@@ -144,6 +145,28 @@ Add both `charmdec` and `eigenius` to your MCP client config (Antigravity, Curso
 - **Evidence Graph (`Eigenius Kernel` column):** Committed Eigenius layers appear on the right connected by curved `promotes` edges from promoted claims/evidence (indigo for `Loaded`, emerald green for `Verified · Holds`). Hover any Eigenius layer node to trace its full upstream provenance back to raw `E#` tool payloads.
 - **Side Peek Layer Inspector:** Click any Eigenius layer node (or any claim's Eigenius badge) to inspect the branch, full copyable `layerId`, verdict, linked `C#`/`E#` resources with Eigenius URNs, a ready-to-copy **EigenQL** query, and a link to `http://localhost:8080/notebooks/`.
 - **`Eigenius` Workbench Tab:** Shows committed layers, kernel verdict counts, promoted resources, copyable EigenQL snippets, and a **Not Yet Promoted / Excluded** section highlighting artifacts kept out of Eigenius and synthesis claims ready for formalization.
+
+## IV&V Pilot Protocols (`server/scripts/ivv/`)
+
+These scripts reproduce the IV&V pilot through CharmDec's own MCP endpoint, using the same surface an external agent uses. Run them with `npm run dev` up and the `wrn-corpus`, `dismech`, `pubmed` and `y0` servers connected.
+
+```bash
+cd server
+npm run ivv:wrn                                   # Test 1A: WRN argument with DNF premise groups + Rule 5 what-if
+npm run ivv:dismech -- Lynch_Syndrome Rosacea Gout  # Test 2: DisMech evidence audits (Strict Audit)
+npm run ivv:y0                                    # Test 3: y0 identification over certified edge claims
+scripts/ivv/load-wrn-chain.sh && npm run ivv:wrn-ref  # Test 1B: load the Eigenius WRN chain, then the reference check
+```
+
+- **Test 1A** rebuilds the WRN argument from Hans-Martin Will's Eigenius encoding: 28 span-anchored claims, with warrant lanes as DNF premise groups. It then publishes a Rule 5 sensitivity table.
+- **Test 2** audits each disorder in its own workspace:
+  - It anchors every curated snippet by `jsonpath`, and re-checks each against the PubMed abstract.
+  - It publishes a scorecard, a per-reference fragility table (joint what-if retract via `GET /api/workspaces/:id/claims/impact?ids=…`), a mechanisms × references matrix and a brief.
+  - It records its findings as annotations.
+- **Test 1B** compares the Test 1A claims with Hans-Martin Will's Eigenius encoding of the same paper:
+  - `load-wrn-chain.sh` loads the encoding onto its own kernel branch.
+  - `ivv:wrn-ref` imports that branch read-only and publishes a claim-by-claim agreement table. It compares each CharmDec ledger status with the kernel's status: **Holds** for an institution verdict, **Grounded** for a conclusion whose grounds certificate the kernel checked at commit.
+- **Test 3** compiles certified edge claims into an ADMG and records each `y0__identify_effect` verdict as `compute` evidence. The verdict backs a `derived` claim whose premises are the edges used plus `marked` latent-confounding assumptions, so a result that depends on an assumption is capped at `inferred`.
 
 ## Verification & Testing
 

@@ -3,6 +3,7 @@ import path from "node:path";
 import crypto from "node:crypto";
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js";
+import { StreamableHTTPClientTransport } from "@modelcontextprotocol/sdk/client/streamableHttp.js";
 import type { ToolDefinition } from "../llm/types.js";
 import type { ToolExecutor, ToolMetadata } from "../runner/quickjs-runner.js";
 import { isEmptyToolOutput } from "../runner/quickjs-runner.js";
@@ -10,9 +11,24 @@ import type { ArtifactRecord, ToolClass } from "../types.js";
 
 export interface RegistryServerEntry {
   dir?: string;
-  command: string;
-  args: string[];
+  /** stdio transport: command + args spawn a local server process. */
+  command?: string;
+  args?: string[];
   env?: Record<string, string>;
+  /**
+   * Streamable HTTP transport: connect to an already-running MCP endpoint
+   * (e.g. the Eigenius orchestrator at http://localhost:8080/mcp) instead of
+   * spawning a process. `${VAR}` / `${VAR:-default}` are expanded from the
+   * environment so hosts can be overridden without editing the registry.
+   */
+  url?: string;
+  headers?: Record<string, string>;
+  /**
+   * Glob patterns for upstream tools that must never be exposed or executed
+   * through CharmDec (e.g. kernel-mutating `eigenius_load`). Fail-closed:
+   * excluded tools are neither listed nor callable.
+   */
+  excludeTools?: string[];
   toolClass: ToolClass;
   effect: "read" | "write";
   description?: string;
@@ -36,9 +52,24 @@ export interface ServerStatus {
 interface ConnectedServer {
   name: string;
   client: Client;
-  transport: StdioClientTransport;
+  transport: StdioClientTransport | StreamableHTTPClientTransport;
   tools: ToolDefinition[];
   entry: RegistryServerEntry;
+}
+
+/** Expand `${VAR}` and `${VAR:-default}` from the given environment. */
+export function expandEnvTemplate(
+  value: string,
+  env: Record<string, string | undefined> = process.env
+): string {
+  return value.replace(/\$\{([A-Za-z_][A-Za-z0-9_]*)(?::-([^}]*))?\}/g, (_m, name: string, dflt?: string) => {
+    const v = env[name];
+    return v !== undefined && v !== "" ? v : dflt ?? "";
+  });
+}
+
+export function isToolExcluded(entry: RegistryServerEntry, rawTool: string): boolean {
+  return (entry.excludeTools || []).some(p => matchGlob(p, rawTool));
 }
 
 function matchGlob(pattern: string, value: string): boolean {
@@ -166,32 +197,47 @@ export class MCPManager implements ToolExecutor {
     try {
       await this.disconnectServer(name);
 
-      // Resolve relative script paths inside args against mcpRootDir
-      const resolvedArgs = entry.args.map(arg => {
-        if (
-          arg.endsWith(".js") ||
-          arg.endsWith(".mjs") ||
-          (entry.dir && arg === entry.dir)
-        ) {
-          const candidate = path.resolve(this.mcpRootDir, arg);
-          if (fs.existsSync(candidate)) return candidate;
+      let transport: StdioClientTransport | StreamableHTTPClientTransport;
+      if (entry.url) {
+        const url = new URL(expandEnvTemplate(entry.url));
+        const headers: Record<string, string> = {};
+        for (const [k, v] of Object.entries(entry.headers || {})) {
+          headers[k] = expandEnvTemplate(v);
         }
-        return arg;
-      });
+        transport = new StreamableHTTPClientTransport(url, {
+          requestInit: Object.keys(headers).length > 0 ? { headers } : undefined,
+        });
+      } else {
+        if (!entry.command) {
+          throw new Error(`Registry entry '${name}' needs either 'command' (stdio) or 'url' (HTTP)`);
+        }
+        // Resolve relative script paths inside args against mcpRootDir
+        const resolvedArgs = (entry.args || []).map(arg => {
+          if (
+            arg.endsWith(".js") ||
+            arg.endsWith(".mjs") ||
+            (entry.dir && arg === entry.dir)
+          ) {
+            const candidate = path.resolve(this.mcpRootDir, arg);
+            if (fs.existsSync(candidate)) return candidate;
+          }
+          return arg;
+        });
 
-      const env: Record<string, string> = {};
-      for (const [k, v] of Object.entries(process.env)) {
-        if (v !== undefined) env[k] = v;
-      }
-      if (entry.env) {
-        Object.assign(env, entry.env);
-      }
+        const env: Record<string, string> = {};
+        for (const [k, v] of Object.entries(process.env)) {
+          if (v !== undefined) env[k] = v;
+        }
+        if (entry.env) {
+          Object.assign(env, entry.env);
+        }
 
-      const transport = new StdioClientTransport({
-        command: entry.command,
-        args: resolvedArgs,
-        env,
-      });
+        transport = new StdioClientTransport({
+          command: entry.command,
+          args: resolvedArgs,
+          env,
+        });
+      }
 
       const client = new Client(
         { name: "charmdec", version: "0.1.0" },
@@ -200,9 +246,11 @@ export class MCPManager implements ToolExecutor {
       await client.connect(transport);
 
       const listRes = await client.listTools();
-      const tools: ToolDefinition[] = (listRes.tools || []).map(t => ({
+      const tools: ToolDefinition[] = (listRes.tools || [])
+        .filter(t => !isToolExcluded(entry, t.name))
+        .map(t => ({
         name: `${name}__${t.name}`,
-        description: `[${entry.toolClass}] ${t.description || t.name}`,
+        description: `[${resolveToolMetadataFromRegistry(this.registry, `${name}__${t.name}`).toolClass}] ${t.description || t.name}`,
         inputSchema: (t.inputSchema as Record<string, unknown>) || {
           type: "object",
           properties: {},
@@ -281,6 +329,13 @@ export class MCPManager implements ToolExecutor {
     if (!srv) {
       return {
         text: `MCP server not connected: ${serverName}`,
+        isError: true,
+        isEmpty: true,
+      };
+    }
+    if (isToolExcluded(srv.entry, rawTool)) {
+      return {
+        text: `Tool ${qualifiedToolName} is excluded by registry.json (excludeTools)`,
         isError: true,
         isEmpty: true,
       };

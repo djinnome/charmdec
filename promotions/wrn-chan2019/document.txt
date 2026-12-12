@@ -1,0 +1,55 @@
+Synthetic Lethality & Clinical Rationale
+
+dMMR / MSI Biology & Study Hypothesis
+
+NGS & PCR MSI Cohort Classification
+
+Achilles CRISPR Screen (#1 WRN)
+
+Project DRIVE RNAi Screen (#1 WRN)
+
+WRN Selectively Essential in MSI
+
+Only MSI-Selective RecQ Helicase
+
+MSI Strong Biomarker (PPV & Sens.)
+
+Predominant Lineages Carry Higher Indel Load
+
+WRN Dependency Tracks MS Deletion Load
+
+Wet-Lab Selective Viability Impairment
+
+On-Target Rescue by Wild-Type WRN cDNA
+
+Exonuclease Activity Dispensable (E84A)
+
+Helicase Activity Required (K577M Fails)
+
+In Vivo KM12 Xenograft & MSI Organoid
+
+In Vivo C911 Seed-Matched Control
+
+MSI-Selective Cell-Cycle Arrest (EdU)
+
+MSI-Selective Apoptosis (Annexin V / PI)
+
+GSEA & p-p53(S15) / p21 DDR Activation
+
+TP53 Modulates But Does Not Abolish Dependence
+
+MSI-Selective Double-Strand DNA Breaks
+
+Apical pATM(S1981) & Chk2(T68) Signaling
+
+Rejected: Not a Telomeric Fusion/Loss Defect
+
+WRN Dispersed to Nucleoplasm in MSI
+
+Rejected: Paralog Loss & POLE Hypermutation
+
+Ch3+5 Restores Functional MMR Activity
+
+dMMR Contributes Partially to WRN Dependence
+
+WRN Helicase Is Synthetic-Lethal in MSI Cancers

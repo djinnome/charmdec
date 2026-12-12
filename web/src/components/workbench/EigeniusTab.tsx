@@ -20,6 +20,7 @@ import {
   verdictBadgeStyle,
 } from "../../lib/eigenius-ui.ts";
 import { KIND_BADGE, STATUS_BADGE, statusLabel } from "../../lib/epistemic-ui.ts";
+import EigeniusImportPanel from "./EigeniusImportPanel.tsx";
 
 export default function EigeniusTab() {
   const snapshot = useWorkspaceStore(s => s.snapshot);
@@ -151,6 +152,9 @@ export default function EigeniusTab() {
             </div>
           </div>
         </div>
+
+        {/* Eigenius → CharmDec: read-only kernel imports */}
+        <EigeniusImportPanel />
 
         {/* Empty State */}
         {layers.length === 0 ? (

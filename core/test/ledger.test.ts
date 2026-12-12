@@ -5,6 +5,7 @@ import {
   assertClaim,
   emptyLedger,
   previewRetractClaimImpact,
+  previewRetractClaimsImpact,
   previewRetractEvidenceImpact,
   recordEvidence,
   replayOps,
@@ -329,4 +330,21 @@ test("issue #6: supersedeClaim preserves link symmetry when old claim is already
   // Out-of-range oldClaimId also keeps links absent and symmetric
   l = supersedeClaim(l, 99, "observed", { tag: "present", id: 0 }, true, false, []);
   assert.deepEqual(l.claims[4].supersedes, { tag: "absent" });
+});
+
+test("joint what-if retract catches failures no single retraction shows (DNF redundancy)", () => {
+  let l = emptyLedger();
+  l = recordEvidence(l, "literature", "valid", []);
+  const P = { tag: "present", id: 0 } as const;
+  l = assertClaim(l, "declared", P, true, true, []); // C0: paper A evidence
+  l = assertClaim(l, "declared", P, true, true, []); // C1: paper B evidence
+  l = assertClaim(l, "declared", P, true, true, [[0], [1]]); // C2: node supported by A OR B
+  l = assertClaim(l, "declared", P, true, true, [[2]]); // C3: edge out of the node
+  assert.equal(l.claims[2].status, "certified");
+
+  assert.deepEqual(previewRetractClaimImpact(l, 0), [], "losing A alone is survivable");
+  assert.deepEqual(previewRetractClaimImpact(l, 1), [], "losing B alone is survivable");
+  assert.deepEqual(previewRetractClaimsImpact(l, [0, 1]), [2, 3], "losing both fails the node and its edge");
+  assert.deepEqual(previewRetractClaimsImpact(l, [0, 0, 99]), [], "duplicates / out-of-range ids are ignored");
+  assert.equal(l.claims[2].status, "certified", "preview never mutates the ledger");
 });

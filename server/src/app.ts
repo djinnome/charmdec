@@ -5,6 +5,7 @@ import cors from "cors";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 import {
   previewRetractClaimImpact,
+  previewRetractClaimsImpact,
   previewRetractEvidenceImpact,
 } from "../../core/src/ops.js";
 import type { SqliteLedgerStore } from "./store/sqlite-store.js";
@@ -14,6 +15,7 @@ import { ChatOrchestrator } from "./chat/orchestrator.js";
 import { executeEpistemicScript } from "./runner/quickjs-runner.js";
 import { WorkspaceEventBus } from "./events/bus.js";
 import { createCharmDecMcpServer } from "./mcp-server/create-server.js";
+import { importEigeniusIntoWorkspace } from "./eigenius/import.js";
 import type {
   AnnotationStance,
   AnnotationTargetType,
@@ -287,6 +289,25 @@ export function createApp(deps: AppDeps): express.Express {
     res.json(store.getWorkspaceSnapshot(ws.id));
   });
 
+  // Joint what-if retract of several claims: /claims/impact?ids=0,3,7
+  app.get("/api/workspaces/:id/claims/impact", (req, res) => {
+    const ws = store.getWorkspace(req.params.id);
+    if (!ws) {
+      res.status(404).json({ error: "Workspace not found" });
+      return;
+    }
+    const ids = String(req.query.ids || "")
+      .split(",")
+      .map(s => Number.parseInt(s, 10))
+      .filter(n => Number.isFinite(n));
+    const impactedClaimIds = previewRetractClaimsImpact(store.getLedger(ws.id), ids);
+    res.json({
+      claimIds: ids,
+      impactedClaimIds,
+      impactedLabels: impactedClaimIds.map(id => `C${id + 1}`),
+    });
+  });
+
   app.get("/api/workspaces/:id/claims/:claimId/impact", (req, res) => {
     const ws = store.getWorkspace(req.params.id);
     if (!ws) {
@@ -449,6 +470,36 @@ export function createApp(deps: AppDeps): express.Express {
     });
     bus.emitChange(ws.id, `eigenius_promoted:${layerId.slice(0, 12)}`);
     res.status(201).json(rec);
+  });
+
+  // Eigenius → CharmDec read-only kernel import
+  app.post("/api/workspaces/:id/eigenius/import", async (req, res) => {
+    const ws = store.getWorkspace(req.params.id);
+    if (!ws) {
+      res.status(404).json({ error: "Workspace not found" });
+      return;
+    }
+    const body = (req.body || {}) as {
+      branch?: string;
+      roots?: string[];
+      followPrefixes?: string[];
+      maxNodes?: number;
+      maxDepth?: number;
+      query?: string;
+    };
+    try {
+      const { record, label } = await importEigeniusIntoWorkspace({ store, mcp, bus }, ws.id, {
+        branch: String(body.branch || ""),
+        roots: Array.isArray(body.roots) ? body.roots.map(String) : [],
+        followPrefixes: Array.isArray(body.followPrefixes) ? body.followPrefixes.map(String) : undefined,
+        maxNodes: typeof body.maxNodes === "number" ? body.maxNodes : undefined,
+        maxDepth: typeof body.maxDepth === "number" ? body.maxDepth : undefined,
+        query: typeof body.query === "string" ? body.query : undefined,
+      });
+      res.status(201).json({ ...record, evidenceLabel: label });
+    } catch (err) {
+      res.status(400).json({ error: err instanceof Error ? err.message : String(err) });
+    }
   });
 
   // -------------------------------------------------------------------------

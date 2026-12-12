@@ -1,0 +1,1262 @@
+{
+  "namespace": "urn:eigenius:pub:wrn",
+  "docId": "charmdec-wrn-chan2019",
+  "summary": {
+    "includedClaims": 28,
+    "includedEvidence": 1,
+    "includedReferences": 2,
+    "excludedClaims": 0,
+    "resourceCount": 87
+  },
+  "manifest": [
+    {
+      "targetType": "evidence",
+      "targetId": "0",
+      "label": "E1",
+      "resourceIri": "urn:eigenius:pub:wrn:evidence:e1",
+      "traceIri": "urn:eigenius:pub:wrn:evidence:e1",
+      "kind": "literature"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "0",
+      "label": "C1",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c1",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c1",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "1",
+      "label": "C2",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c2",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c2",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "2",
+      "label": "C3",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c3",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c3",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "3",
+      "label": "C4",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c4",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c4",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "4",
+      "label": "C5",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c5",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c5",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "5",
+      "label": "C6",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c6",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c6",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "6",
+      "label": "C7",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c7",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c7",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "7",
+      "label": "C8",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c8",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c8",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "8",
+      "label": "C9",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c9",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c9",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "9",
+      "label": "C10",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c10",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c10",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "10",
+      "label": "C11",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c11",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c11",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "11",
+      "label": "C12",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c12",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c12",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "12",
+      "label": "C13",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c13",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c13",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "13",
+      "label": "C14",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c14",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c14",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "14",
+      "label": "C15",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c15",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c15",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "15",
+      "label": "C16",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c16",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c16",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "16",
+      "label": "C17",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c17",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c17",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "17",
+      "label": "C18",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c18",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c18",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "18",
+      "label": "C19",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c19",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c19",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "19",
+      "label": "C20",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c20",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c20",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "20",
+      "label": "C21",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c21",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c21",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "21",
+      "label": "C22",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c22",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c22",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "22",
+      "label": "C23",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c23",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c23",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "23",
+      "label": "C24",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c24",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c24",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "24",
+      "label": "C25",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c25",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c25",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "25",
+      "label": "C26",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c26",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c26",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "26",
+      "label": "C27",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c27",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c27",
+      "kind": "declared"
+    },
+    {
+      "targetType": "claim",
+      "targetId": "27",
+      "label": "C28",
+      "resourceIri": "urn:eigenius:pub:wrn:claim:c28",
+      "traceIri": "urn:eigenius:pub:wrn:claim:c28",
+      "kind": "declared"
+    }
+  ],
+  "excluded": [],
+  "formalizationDocument": {
+    "docId": "charmdec-wrn-chan2019",
+    "ns": "urn:eigenius:pub:wrn",
+    "sourcePath": "charmdec://workspace/29caa6f2-95aa-4993-a894-63a598ab6b5a",
+    "sourceText": "Synthetic Lethality & Clinical Rationale\n\ndMMR / MSI Biology & Study Hypothesis\n\nNGS & PCR MSI Cohort Classification\n\nAchilles CRISPR Screen (#1 WRN)\n\nProject DRIVE RNAi Screen (#1 WRN)\n\nWRN Selectively Essential in MSI\n\nOnly MSI-Selective RecQ Helicase\n\nMSI Strong Biomarker (PPV & Sens.)\n\nPredominant Lineages Carry Higher Indel Load\n\nWRN Dependency Tracks MS Deletion Load\n\nWet-Lab Selective Viability Impairment\n\nOn-Target Rescue by Wild-Type WRN cDNA\n\nExonuclease Activity Dispensable (E84A)\n\nHelicase Activity Required (K577M Fails)\n\nIn Vivo KM12 Xenograft & MSI Organoid\n\nIn Vivo C911 Seed-Matched Control\n\nMSI-Selective Cell-Cycle Arrest (EdU)\n\nMSI-Selective Apoptosis (Annexin V / PI)\n\nGSEA & p-p53(S15) / p21 DDR Activation\n\nTP53 Modulates But Does Not Abolish Dependence\n\nMSI-Selective Double-Strand DNA Breaks\n\nApical pATM(S1981) & Chk2(T68) Signaling\n\nRejected: Not a Telomeric Fusion/Loss Defect\n\nWRN Dispersed to Nucleoplasm in MSI\n\nRejected: Paralog Loss & POLE Hypermutation\n\nCh3+5 Restores Functional MMR Activity\n\ndMMR Contributes Partially to WRN Dependence\n\nWRN Helicase Is Synthetic-Lethal in MSI Cancers"
+  },
+  "eigonJson": [
+    {
+      "@id": "urn:eigenius:pub:wrn:evidence:e1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:ObservedResource"
+      ],
+      "urn:eigenius:core:short_name": "E1",
+      "urn:eigenius:core:description": "CharmDec E1 (wrn-corpus__fetch_manuscript, class=literature, status=valid, sha256=b023c39cd76a53097cba111747d6eab208435b8d5fea24f2703c71ea75abed33)",
+      "urn:eigenius:reflection:source": "charmdec:wrn-corpus__fetch_manuscript (runtime=mcp, sha256=b023c39cd76a53097cba111747d6eab208435b8d5fea24f2703c71ea75abed33)",
+      "urn:eigenius:reflection:observed_at": "2026-12-10T05:33:15.514Z",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:33:15.514Z"
+    },
+    {
+      "@id": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Reference"
+      ],
+      "urn:eigenius:reference:pmid": "30971823",
+      "urn:eigenius:reference:url": "https://pubmed.ncbi.nlm.nih.gov/30971823/"
+    },
+    {
+      "@id": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Reference"
+      ],
+      "urn:eigenius:reference:doi": "10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:url": "https://doi.org/10.1038/s41586-019-1102-x"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C1",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] Synthetic Lethality & Clinical Rationale",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Synthetic Lethality & Clinical Rationale Verified excerpt: \"Synthetic lethality, an interaction whereby the co-occurrenc\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.973Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c1-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C1",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Synthetic Lethality & Clinical Rationale",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.973Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c1-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C1",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Synthetic Lethality & Clinical Rationale",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.973Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C2",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] dMMR / MSI Biology & Study Hypothesis",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "dMMR / MSI Biology & Study Hypothesis Verified excerpt: \"Hypothesizing that other DNA repair defects would give rise\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.974Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c2-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C2",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "dMMR / MSI Biology & Study Hypothesis",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.974Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c2-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C2",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "dMMR / MSI Biology & Study Hypothesis",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.974Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c3",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C3",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] NGS & PCR MSI Cohort Classification",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "NGS & PCR MSI Cohort Classification Verified excerpt: \"We ascertained MSI status using next-generation sequencing (\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.975Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c3-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C3",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "NGS & PCR MSI Cohort Classification",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.975Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c3-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C3",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "NGS & PCR MSI Cohort Classification",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.975Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c4",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C4",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] Achilles CRISPR Screen (#1 WRN)",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Achilles CRISPR Screen (#1 WRN) Verified excerpt: \"Hypothesizing that MSI/dMMR may create vulnerabilities, we q\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.975Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c4-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C4",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Achilles CRISPR Screen (#1 WRN)",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.975Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c4-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C4",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Achilles CRISPR Screen (#1 WRN)",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.975Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c5",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C5",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] Project DRIVE RNAi Screen (#1 WRN)",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Project DRIVE RNAi Screen (#1 WRN) Verified excerpt: \"Project Achilles screened 517 cell lines with a genome-scale\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.975Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c5-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C5",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Project DRIVE RNAi Screen (#1 WRN)",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.975Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c5-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C5",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Project DRIVE RNAi Screen (#1 WRN)",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.975Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c6",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C6",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] WRN Selectively Essential in MSI",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "WRN Selectively Essential in MSI Verified excerpt: \"Here we analyzed data from large-scale CRISPR/Cas9 knockout\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.976Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c6-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C6",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "WRN Selectively Essential in MSI",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.976Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c6-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C6",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "WRN Selectively Essential in MSI",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.976Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c7",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C7",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] Only MSI-Selective RecQ Helicase",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Only MSI-Selective RecQ Helicase Verified excerpt: \"In contrast, none of the four other RecQ DNA helicases were\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.976Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c7-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C7",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Only MSI-Selective RecQ Helicase",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.976Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c7-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C7",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Only MSI-Selective RecQ Helicase",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.976Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c8",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C8",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] MSI Strong Biomarker (PPV & Sens.)",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "MSI Strong Biomarker (PPV & Sens.) Verified excerpt: \"We then evaluated MSI as a biomarker for WRN dependency, dem\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.977Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c8-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C8",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "MSI Strong Biomarker (PPV & Sens.)",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.977Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c8-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C8",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "MSI Strong Biomarker (PPV & Sens.)",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.977Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c9",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C9",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] Predominant Lineages Carry Higher Indel Load",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Predominant Lineages Carry Higher Indel Load Verified excerpt: \"MSI is most commonly observed in colorectal, endometrial, ga\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.977Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c9-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C9",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Predominant Lineages Carry Higher Indel Load",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.977Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c9-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C9",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Predominant Lineages Carry Higher Indel Load",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.977Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c10",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C10",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] WRN Dependency Tracks MS Deletion Load",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "WRN Dependency Tracks MS Deletion Load Verified excerpt: \"Indeed, WRN dependency correlated with the number of microsa\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.978Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c10-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C10",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "WRN Dependency Tracks MS Deletion Load",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.978Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c10-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C10",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "WRN Dependency Tracks MS Deletion Load",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.978Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c11",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C11",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] Wet-Lab Selective Viability Impairment",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Wet-Lab Selective Viability Impairment Verified excerpt: \"Effects of WRN knockout were comparable to ‘pan-essential’ c\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.978Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c11-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C11",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Wet-Lab Selective Viability Impairment",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.978Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c11-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C11",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Wet-Lab Selective Viability Impairment",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.978Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c12",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C12",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] On-Target Rescue by Wild-Type WRN cDNA",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "On-Target Rescue by Wild-Type WRN cDNA Verified excerpt: \"To validate that these phenotypes were attributable to WRN i\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.979Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c12-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C12",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "On-Target Rescue by Wild-Type WRN cDNA",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.979Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c12-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C12",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "On-Target Rescue by Wild-Type WRN cDNA",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.979Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c13",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C13",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] Exonuclease Activity Dispensable (E84A)",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Exonuclease Activity Dispensable (E84A) Verified excerpt: \"MSI cancer models required the helicase activity, but not th\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.979Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c13-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C13",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Exonuclease Activity Dispensable (E84A)",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.979Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c13-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C13",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Exonuclease Activity Dispensable (E84A)",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.979Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c14",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C14",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] Helicase Activity Required (K577M Fails)",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Helicase Activity Required (K577M Fails) Verified excerpt: \"MSI cancer models required the helicase activity, but not th\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.979Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c14-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C14",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Helicase Activity Required (K577M Fails)",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.979Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c14-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C14",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Helicase Activity Required (K577M Fails)",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.979Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c15",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C15",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] In Vivo KM12 Xenograft & MSI Organoid",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "In Vivo KM12 Xenograft & MSI Organoid Verified excerpt: \"Next, we validated WRN dependency in vivo with xenografts of\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.980Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c15-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C15",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "In Vivo KM12 Xenograft & MSI Organoid",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.980Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c15-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C15",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "In Vivo KM12 Xenograft & MSI Organoid",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.980Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c16",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C16",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] In Vivo C911 Seed-Matched Control",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "In Vivo C911 Seed-Matched Control Verified excerpt: \"Next, we validated WRN dependency in vivo with xenografts of\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.980Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c16-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C16",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "In Vivo C911 Seed-Matched Control",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.980Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c16-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C16",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "In Vivo C911 Seed-Matched Control",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.980Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c17",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C17",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] MSI-Selective Cell-Cycle Arrest (EdU)",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "MSI-Selective Cell-Cycle Arrest (EdU) Verified excerpt: \"To pursue the basis of WRN dependency, we first performed ce\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.980Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c17-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C17",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "MSI-Selective Cell-Cycle Arrest (EdU)",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.980Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c17-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C17",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "MSI-Selective Cell-Cycle Arrest (EdU)",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.980Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c18",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C18",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] MSI-Selective Apoptosis (Annexin V / PI)",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "MSI-Selective Apoptosis (Annexin V / PI) Verified excerpt: \"WRN depletion induced double-strand DNA breaks (DSB) and pro\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.981Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c18-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C18",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "MSI-Selective Apoptosis (Annexin V / PI)",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.981Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c18-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C18",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "MSI-Selective Apoptosis (Annexin V / PI)",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.981Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c19",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C19",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] GSEA & p-p53(S15) / p21 DDR Activation",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "GSEA & p-p53(S15) / p21 DDR Activation Verified excerpt: \"Consistent with the cell cycle and apoptosis assays, mRNA se\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.981Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c19-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C19",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "GSEA & p-p53(S15) / p21 DDR Activation",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.981Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c19-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C19",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "GSEA & p-p53(S15) / p21 DDR Activation",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.981Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c20",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C20",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] TP53 Modulates But Does Not Abolish Dependence",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "TP53 Modulates But Does Not Abolish Dependence Verified excerpt: \"We then re-evaluated our dependency data, stratifying by MSI\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.981Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c20-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C20",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "TP53 Modulates But Does Not Abolish Dependence",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.981Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c20-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C20",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "TP53 Modulates But Does Not Abolish Dependence",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.981Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c21",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C21",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] MSI-Selective Double-Strand DNA Breaks",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "MSI-Selective Double-Strand DNA Breaks Verified excerpt: \"WRN depletion induced double-strand DNA breaks (DSB) and pro\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.982Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c21-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C21",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "MSI-Selective Double-Strand DNA Breaks",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.982Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c21-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C21",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "MSI-Selective Double-Strand DNA Breaks",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.982Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c22",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C22",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] Apical pATM(S1981) & Chk2(T68) Signaling",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Apical pATM(S1981) & Chk2(T68) Signaling Verified excerpt: \"The finding of increased p53 S15 phosphorylation, a phosphor\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.982Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c22-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C22",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Apical pATM(S1981) & Chk2(T68) Signaling",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.982Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c22-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C22",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Apical pATM(S1981) & Chk2(T68) Signaling",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.982Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c23",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C23",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] Rejected: Not a Telomeric Fusion/Loss Defect",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Rejected: Not a Telomeric Fusion/Loss Defect Verified excerpt: \"d, Telomere PNA-FISH of metaphase spreads ± dox-induction of\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.982Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c23-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C23",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Rejected: Not a Telomeric Fusion/Loss Defect",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.982Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c23-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C23",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Rejected: Not a Telomeric Fusion/Loss Defect",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.982Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c24",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C24",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] WRN Dispersed to Nucleoplasm in MSI",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "WRN Dispersed to Nucleoplasm in MSI Verified excerpt: \"After demonstrating the specificity of WRN IF staining (Exte\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.983Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c24-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C24",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "WRN Dispersed to Nucleoplasm in MSI",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.983Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c24-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C24",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "WRN Dispersed to Nucleoplasm in MSI",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.983Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c25",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C25",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] Rejected: Paralog Loss & POLE Hypermutation",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Rejected: Paralog Loss & POLE Hypermutation Verified excerpt: \"We next evaluated the relationship between dMMR and WRN depe\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.983Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c25-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C25",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Rejected: Paralog Loss & POLE Hypermutation",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.983Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c25-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C25",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Rejected: Paralog Loss & POLE Hypermutation",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.983Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c26",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C26",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] Ch3+5 Restores Functional MMR Activity",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Ch3+5 Restores Functional MMR Activity Verified excerpt: \"We then explored whether dMMR contributes to WRN dependence\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.983Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c26-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C26",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Ch3+5 Restores Functional MMR Activity",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.983Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c26-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C26",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "Ch3+5 Restores Functional MMR Activity",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.983Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c27",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C27",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] dMMR Contributes Partially to WRN Dependence",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "dMMR Contributes Partially to WRN Dependence Verified excerpt: \"f, Relative viability of HCT116 ± MMR restoration 7 days fol\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.984Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c27-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C27",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "dMMR Contributes Partially to WRN Dependence",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.984Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c27-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C27",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "dMMR Contributes Partially to WRN Dependence",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.984Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:claim:c28",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reflection:DeclaredResource"
+      ],
+      "urn:eigenius:core:short_name": "C28",
+      "urn:eigenius:core:description": "[CharmDec declared · certified] WRN Helicase Is Synthetic-Lethal in MSI Cancers",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "WRN Helicase Is Synthetic-Lethal in MSI Cancers Verified excerpt: \"These findings expose WRN as a synthetic lethal vulnerabilit\" Grounded in urn:eigenius:pub:wrn:evidence:e1.",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.984Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c28-ref1",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:pmid:30971823",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C28",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "WRN Helicase Is Synthetic-Lethal in MSI Cancers",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.984Z"
+    },
+    {
+      "@id": "urn:eigenius:pub:wrn:citation:c28-ref2",
+      "urn:eigenius:core:is_a": [
+        "urn:eigenius:reference:Citation"
+      ],
+      "urn:eigenius:reference:cites": "urn:eigenius:reference:doi:10.1038/s41586-019-1102-x",
+      "urn:eigenius:reference:citation_type": "urn:eigenius:reference:cites_as_evidence",
+      "urn:eigenius:reference:reference_label": "C28",
+      "urn:eigenius:reflection:declared_by": "charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a",
+      "urn:eigenius:reflection:rationale": "WRN Helicase Is Synthetic-Lethal in MSI Cancers",
+      "urn:eigenius:reflection:timestamp": "2026-12-10T05:34:57.984Z"
+    }
+  ],
+  "eigonJsonString": "[\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:evidence:e1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:ObservedResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"E1\",\n    \"urn:eigenius:core:description\": \"CharmDec E1 (wrn-corpus__fetch_manuscript, class=literature, status=valid, sha256=b023c39cd76a53097cba111747d6eab208435b8d5fea24f2703c71ea75abed33)\",\n    \"urn:eigenius:reflection:source\": \"charmdec:wrn-corpus__fetch_manuscript (runtime=mcp, sha256=b023c39cd76a53097cba111747d6eab208435b8d5fea24f2703c71ea75abed33)\",\n    \"urn:eigenius:reflection:observed_at\": \"2026-12-10T05:33:15.514Z\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:33:15.514Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Reference\"\n    ],\n    \"urn:eigenius:reference:pmid\": \"30971823\",\n    \"urn:eigenius:reference:url\": \"https://pubmed.ncbi.nlm.nih.gov/30971823/\"\n  },\n  {\n    \"@id\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Reference\"\n    ],\n    \"urn:eigenius:reference:doi\": \"10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:url\": \"https://doi.org/10.1038/s41586-019-1102-x\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C1\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] Synthetic Lethality & Clinical Rationale\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Synthetic Lethality & Clinical Rationale Verified excerpt: \\\"Synthetic lethality, an interaction whereby the co-occurrenc\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.973Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c1-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C1\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Synthetic Lethality & Clinical Rationale\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.973Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c1-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C1\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Synthetic Lethality & Clinical Rationale\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.973Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C2\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] dMMR / MSI Biology & Study Hypothesis\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"dMMR / MSI Biology & Study Hypothesis Verified excerpt: \\\"Hypothesizing that other DNA repair defects would give rise\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.974Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c2-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C2\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"dMMR / MSI Biology & Study Hypothesis\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.974Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c2-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C2\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"dMMR / MSI Biology & Study Hypothesis\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.974Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c3\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C3\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] NGS & PCR MSI Cohort Classification\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"NGS & PCR MSI Cohort Classification Verified excerpt: \\\"We ascertained MSI status using next-generation sequencing (\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.975Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c3-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C3\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"NGS & PCR MSI Cohort Classification\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.975Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c3-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C3\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"NGS & PCR MSI Cohort Classification\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.975Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c4\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C4\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] Achilles CRISPR Screen (#1 WRN)\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Achilles CRISPR Screen (#1 WRN) Verified excerpt: \\\"Hypothesizing that MSI/dMMR may create vulnerabilities, we q\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.975Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c4-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C4\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Achilles CRISPR Screen (#1 WRN)\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.975Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c4-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C4\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Achilles CRISPR Screen (#1 WRN)\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.975Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c5\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C5\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] Project DRIVE RNAi Screen (#1 WRN)\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Project DRIVE RNAi Screen (#1 WRN) Verified excerpt: \\\"Project Achilles screened 517 cell lines with a genome-scale\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.975Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c5-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C5\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Project DRIVE RNAi Screen (#1 WRN)\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.975Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c5-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C5\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Project DRIVE RNAi Screen (#1 WRN)\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.975Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c6\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C6\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] WRN Selectively Essential in MSI\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"WRN Selectively Essential in MSI Verified excerpt: \\\"Here we analyzed data from large-scale CRISPR/Cas9 knockout\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.976Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c6-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C6\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"WRN Selectively Essential in MSI\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.976Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c6-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C6\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"WRN Selectively Essential in MSI\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.976Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c7\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C7\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] Only MSI-Selective RecQ Helicase\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Only MSI-Selective RecQ Helicase Verified excerpt: \\\"In contrast, none of the four other RecQ DNA helicases were\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.976Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c7-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C7\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Only MSI-Selective RecQ Helicase\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.976Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c7-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C7\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Only MSI-Selective RecQ Helicase\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.976Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c8\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C8\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] MSI Strong Biomarker (PPV & Sens.)\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"MSI Strong Biomarker (PPV & Sens.) Verified excerpt: \\\"We then evaluated MSI as a biomarker for WRN dependency, dem\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.977Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c8-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C8\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"MSI Strong Biomarker (PPV & Sens.)\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.977Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c8-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C8\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"MSI Strong Biomarker (PPV & Sens.)\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.977Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c9\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C9\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] Predominant Lineages Carry Higher Indel Load\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Predominant Lineages Carry Higher Indel Load Verified excerpt: \\\"MSI is most commonly observed in colorectal, endometrial, ga\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.977Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c9-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C9\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Predominant Lineages Carry Higher Indel Load\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.977Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c9-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C9\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Predominant Lineages Carry Higher Indel Load\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.977Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c10\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C10\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] WRN Dependency Tracks MS Deletion Load\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"WRN Dependency Tracks MS Deletion Load Verified excerpt: \\\"Indeed, WRN dependency correlated with the number of microsa\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.978Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c10-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C10\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"WRN Dependency Tracks MS Deletion Load\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.978Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c10-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C10\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"WRN Dependency Tracks MS Deletion Load\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.978Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c11\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C11\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] Wet-Lab Selective Viability Impairment\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Wet-Lab Selective Viability Impairment Verified excerpt: \\\"Effects of WRN knockout were comparable to ‘pan-essential’ c\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.978Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c11-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C11\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Wet-Lab Selective Viability Impairment\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.978Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c11-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C11\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Wet-Lab Selective Viability Impairment\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.978Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c12\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C12\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] On-Target Rescue by Wild-Type WRN cDNA\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"On-Target Rescue by Wild-Type WRN cDNA Verified excerpt: \\\"To validate that these phenotypes were attributable to WRN i\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.979Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c12-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C12\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"On-Target Rescue by Wild-Type WRN cDNA\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.979Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c12-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C12\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"On-Target Rescue by Wild-Type WRN cDNA\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.979Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c13\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C13\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] Exonuclease Activity Dispensable (E84A)\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Exonuclease Activity Dispensable (E84A) Verified excerpt: \\\"MSI cancer models required the helicase activity, but not th\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.979Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c13-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C13\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Exonuclease Activity Dispensable (E84A)\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.979Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c13-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C13\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Exonuclease Activity Dispensable (E84A)\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.979Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c14\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C14\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] Helicase Activity Required (K577M Fails)\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Helicase Activity Required (K577M Fails) Verified excerpt: \\\"MSI cancer models required the helicase activity, but not th\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.979Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c14-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C14\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Helicase Activity Required (K577M Fails)\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.979Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c14-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C14\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Helicase Activity Required (K577M Fails)\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.979Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c15\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C15\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] In Vivo KM12 Xenograft & MSI Organoid\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"In Vivo KM12 Xenograft & MSI Organoid Verified excerpt: \\\"Next, we validated WRN dependency in vivo with xenografts of\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.980Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c15-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C15\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"In Vivo KM12 Xenograft & MSI Organoid\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.980Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c15-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C15\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"In Vivo KM12 Xenograft & MSI Organoid\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.980Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c16\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C16\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] In Vivo C911 Seed-Matched Control\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"In Vivo C911 Seed-Matched Control Verified excerpt: \\\"Next, we validated WRN dependency in vivo with xenografts of\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.980Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c16-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C16\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"In Vivo C911 Seed-Matched Control\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.980Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c16-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C16\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"In Vivo C911 Seed-Matched Control\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.980Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c17\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C17\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] MSI-Selective Cell-Cycle Arrest (EdU)\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"MSI-Selective Cell-Cycle Arrest (EdU) Verified excerpt: \\\"To pursue the basis of WRN dependency, we first performed ce\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.980Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c17-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C17\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"MSI-Selective Cell-Cycle Arrest (EdU)\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.980Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c17-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C17\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"MSI-Selective Cell-Cycle Arrest (EdU)\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.980Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c18\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C18\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] MSI-Selective Apoptosis (Annexin V / PI)\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"MSI-Selective Apoptosis (Annexin V / PI) Verified excerpt: \\\"WRN depletion induced double-strand DNA breaks (DSB) and pro\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.981Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c18-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C18\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"MSI-Selective Apoptosis (Annexin V / PI)\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.981Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c18-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C18\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"MSI-Selective Apoptosis (Annexin V / PI)\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.981Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c19\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C19\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] GSEA & p-p53(S15) / p21 DDR Activation\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"GSEA & p-p53(S15) / p21 DDR Activation Verified excerpt: \\\"Consistent with the cell cycle and apoptosis assays, mRNA se\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.981Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c19-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C19\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"GSEA & p-p53(S15) / p21 DDR Activation\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.981Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c19-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C19\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"GSEA & p-p53(S15) / p21 DDR Activation\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.981Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c20\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C20\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] TP53 Modulates But Does Not Abolish Dependence\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"TP53 Modulates But Does Not Abolish Dependence Verified excerpt: \\\"We then re-evaluated our dependency data, stratifying by MSI\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.981Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c20-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C20\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"TP53 Modulates But Does Not Abolish Dependence\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.981Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c20-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C20\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"TP53 Modulates But Does Not Abolish Dependence\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.981Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c21\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C21\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] MSI-Selective Double-Strand DNA Breaks\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"MSI-Selective Double-Strand DNA Breaks Verified excerpt: \\\"WRN depletion induced double-strand DNA breaks (DSB) and pro\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.982Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c21-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C21\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"MSI-Selective Double-Strand DNA Breaks\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.982Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c21-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C21\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"MSI-Selective Double-Strand DNA Breaks\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.982Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c22\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C22\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] Apical pATM(S1981) & Chk2(T68) Signaling\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Apical pATM(S1981) & Chk2(T68) Signaling Verified excerpt: \\\"The finding of increased p53 S15 phosphorylation, a phosphor\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.982Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c22-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C22\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Apical pATM(S1981) & Chk2(T68) Signaling\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.982Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c22-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C22\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Apical pATM(S1981) & Chk2(T68) Signaling\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.982Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c23\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C23\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] Rejected: Not a Telomeric Fusion/Loss Defect\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Rejected: Not a Telomeric Fusion/Loss Defect Verified excerpt: \\\"d, Telomere PNA-FISH of metaphase spreads ± dox-induction of\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.982Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c23-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C23\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Rejected: Not a Telomeric Fusion/Loss Defect\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.982Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c23-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C23\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Rejected: Not a Telomeric Fusion/Loss Defect\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.982Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c24\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C24\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] WRN Dispersed to Nucleoplasm in MSI\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"WRN Dispersed to Nucleoplasm in MSI Verified excerpt: \\\"After demonstrating the specificity of WRN IF staining (Exte\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.983Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c24-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C24\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"WRN Dispersed to Nucleoplasm in MSI\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.983Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c24-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C24\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"WRN Dispersed to Nucleoplasm in MSI\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.983Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c25\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C25\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] Rejected: Paralog Loss & POLE Hypermutation\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Rejected: Paralog Loss & POLE Hypermutation Verified excerpt: \\\"We next evaluated the relationship between dMMR and WRN depe\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.983Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c25-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C25\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Rejected: Paralog Loss & POLE Hypermutation\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.983Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c25-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C25\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Rejected: Paralog Loss & POLE Hypermutation\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.983Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c26\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C26\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] Ch3+5 Restores Functional MMR Activity\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Ch3+5 Restores Functional MMR Activity Verified excerpt: \\\"We then explored whether dMMR contributes to WRN dependence\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.983Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c26-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C26\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Ch3+5 Restores Functional MMR Activity\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.983Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c26-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C26\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"Ch3+5 Restores Functional MMR Activity\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.983Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c27\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C27\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] dMMR Contributes Partially to WRN Dependence\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"dMMR Contributes Partially to WRN Dependence Verified excerpt: \\\"f, Relative viability of HCT116 ± MMR restoration 7 days fol\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.984Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c27-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C27\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"dMMR Contributes Partially to WRN Dependence\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.984Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c27-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C27\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"dMMR Contributes Partially to WRN Dependence\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.984Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:claim:c28\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reflection:DeclaredResource\"\n    ],\n    \"urn:eigenius:core:short_name\": \"C28\",\n    \"urn:eigenius:core:description\": \"[CharmDec declared · certified] WRN Helicase Is Synthetic-Lethal in MSI Cancers\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"WRN Helicase Is Synthetic-Lethal in MSI Cancers Verified excerpt: \\\"These findings expose WRN as a synthetic lethal vulnerabilit\\\" Grounded in urn:eigenius:pub:wrn:evidence:e1.\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.984Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c28-ref1\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:pmid:30971823\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C28\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"WRN Helicase Is Synthetic-Lethal in MSI Cancers\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.984Z\"\n  },\n  {\n    \"@id\": \"urn:eigenius:pub:wrn:citation:c28-ref2\",\n    \"urn:eigenius:core:is_a\": [\n      \"urn:eigenius:reference:Citation\"\n    ],\n    \"urn:eigenius:reference:cites\": \"urn:eigenius:reference:doi:10.1038/s41586-019-1102-x\",\n    \"urn:eigenius:reference:citation_type\": \"urn:eigenius:reference:cites_as_evidence\",\n    \"urn:eigenius:reference:reference_label\": \"C28\",\n    \"urn:eigenius:reflection:declared_by\": \"charmdec:29caa6f2-95aa-4993-a894-63a598ab6b5a\",\n    \"urn:eigenius:reflection:rationale\": \"WRN Helicase Is Synthetic-Lethal in MSI Cancers\",\n    \"urn:eigenius:reflection:timestamp\": \"2026-12-10T05:34:57.984Z\"\n  }\n]"
+}
